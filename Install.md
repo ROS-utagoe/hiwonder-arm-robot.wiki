@@ -1,6 +1,6 @@
 # Installation Notes
 
-# Development Environment
+## Development Environment
 - [ArmPi | Hiwonder](https://www.hiwonder.hk/collections/new-arrivals/products/hiwonder-armpi-raspberry-pi-4b-ai-vision-robotic-arm-python-program)
 - Raspberry Pi 4 Model B
 - Raspberry Pi OS with desktop
@@ -8,16 +8,16 @@
 ## Components
 | Name | Picture |
 |---|---|
-| Arm Robot |  |
+| Arm Robot | <img src="fig/arm.jpg" width=200> |
 | Raspberry Pi 4 |  |
 | Raspberry Adapter |  |
-| AC Adapter (7.5V/6A) |
-| AC Adapter (USB-C) |
+| AC Adapter (7.5V/6A) | <img src="fig/ac-adaptor-7.5.jpg" width=200> |
+| AC Adapter (USB-C) | <img src="fig/ac-adaptor-usb-c.jpg" width=200> |
 | USB Camera | |
 | USB Memory | |
 
-
-### Install OpenCV
+# Installation
+## Install OpenCV
 ```
 sudo apt update
 sudo apt upgrade
@@ -27,3 +27,7 @@ sudo apt install libavutil56 libcairo-gobject2 libgtk-3-0 libqtgui4 libpango-1.0
 
 sudo pip3 install opencv-python==4.1.0.25
 ```
+
+## Install Realsense SDK
+See [Install Realsense](InstallRealsense)
+
