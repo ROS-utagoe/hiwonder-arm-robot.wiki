@@ -3,7 +3,7 @@
 # Development Environment
 - [ArmPi | Hiwonder](https://www.hiwonder.hk/collections/new-arrivals/products/hiwonder-armpi-raspberry-pi-4b-ai-vision-robotic-arm-python-program)
 - Raspberry Pi 4 Model B
-- Raspberry Pi OS Lite
+- Raspberry Pi OS with desktop
 
 ## Components
 | Name | Picture |

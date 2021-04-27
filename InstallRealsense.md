@@ -93,3 +93,25 @@ sudo make install
 echo "export PYTHONPATH=$PYTHONPATH:/usr/local/lib" >> ~/.bashrc
 source ~/.bashrc
 ```
+
+## 10. Change Pi Setting
+```
+sudo apt install python-opengl
+sudo -H pip3 install pyopengl
+sudo -H pip3 install pyopengl_accelerate
+sudo raspi-config
+"7.Advanced Options" - "A7 GL Driver" - "G2 GL (Fake KMS)"
+```
+
+Then, reboot.
+```
+sudo reboot
+```
+
+# Check if it is Installed
+Open desktop environment of Raspberry Pi (etc. VNC).
+
+Open a terminal and run `realsense-viewer`
+```
+realsense-viewer
+```
