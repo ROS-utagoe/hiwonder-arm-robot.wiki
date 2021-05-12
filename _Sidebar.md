@@ -1,2 +1,3 @@
 - [Install ArmPi](Install)
 - [Install Realsense SDK](InstallRealsense)
+- [Servo Motors](ServoMotor)
